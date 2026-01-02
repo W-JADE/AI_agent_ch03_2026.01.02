@@ -10,7 +10,10 @@ df = pd.DataFrame({
     "comments": [5, 18, 42, 30, 12]
 })
 
-plt.scatter(df["views"], df["comments"])
+df_sorted = df.sort_values("views")
+
+#plt.scatter(df["views"], df["comments"])
+plt.plot(df_sorted["views"], df_sorted["comments"], marker="o")
 
 
 plt.title("조회 수와 댓글 수의 관계")
